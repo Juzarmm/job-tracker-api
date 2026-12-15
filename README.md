@@ -10,7 +10,7 @@ Built with FastAPI and SQLite. 28 tests run without a network or an account.
 - Interactive docs (try requests in the browser): https://job-tracker-api-qwmt.onrender.com/docs
 - Counts: https://job-tracker-api-qwmt.onrender.com/stats
 
-The demo starts with 3 sample applications. Anyone with the link can add, change, and delete this data. A scheduled job in the [profile repo](https://github.com/Juzarmm/Juzarmm/blob/main/.github/workflows/keep-awake.yml) pings this service every 10 minutes from about 06:00 to 17:00 UTC, so it is usually awake in that window. Outside that window the free Render service sleeps after 15 minutes without visits, and the first request can take up to a minute. The data also resets when the service restarts.
+The demo starts with 3 sample applications. Anyone with the link can add, change, and delete this data. A free cron-job.org schedule and a scheduled job in the [profile repo](https://github.com/Juzarmm/Juzarmm/blob/main/.github/workflows/keep-awake.yml) ping this service every 10 minutes from about 08:00 to 15:00 UTC, so it is usually awake in that window. Outside that window the free Render service sleeps after 15 minutes without visits, and the first request can take up to a minute. The data also resets when the service restarts.
 
 ## Endpoints
 
