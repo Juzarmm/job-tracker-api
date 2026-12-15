@@ -4,6 +4,14 @@ A small REST API to track your job applications. Add an application, move it thr
 
 Built with FastAPI and SQLite. 28 tests run without a network or an account.
 
+## Live demo
+
+- API: https://job-tracker-api-qwmt.onrender.com/
+- Interactive docs (try requests in the browser): https://job-tracker-api-qwmt.onrender.com/docs
+- Counts: https://job-tracker-api-qwmt.onrender.com/stats
+
+The demo starts with 3 sample applications. Anyone with the link can add, change, and delete this data. The free Render service sleeps after 15 minutes without visits, so the first request can take up to a minute. It also resets the data when the service restarts.
+
 ## Endpoints
 
 | Method | Path | What it does |
@@ -75,6 +83,15 @@ python -m pytest
 - Pydantic models validate input before the database sees it.
 - Every database call opens and closes its own SQLite connection, and uses SQL parameters, never string-built queries with user values.
 - Bad input returns 422, unknown ids return 404, create returns 201, delete returns 204.
+
+## Deploy on Render
+
+Render runs this repo as a Python web service:
+
+- Build command: `pip install -r requirements.txt`
+- Start command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+- Health check path: `/health`
+- Plan: free
 
 ## Limits
 
