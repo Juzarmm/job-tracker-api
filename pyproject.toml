@@ -1,0 +1,15 @@
+[project]
+name = "job-tracker-api"
+version = "1.0.0"
+description = "A small REST API to track job applications. FastAPI + SQLite, with tests."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30,<1",
+    "pydantic>=2,<3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
